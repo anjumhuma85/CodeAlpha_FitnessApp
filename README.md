@@ -1,17 +1,24 @@
-# fitness_app
+# Fitness Tracker App (CodeAlpha Internship)
 
-A new Flutter project.
+A Flutter-based Fitness Tracker application built during my CodeAlpha internship.
 
-## Getting Started
+## Features
+- Step tracking using Pedometer
+- Calories & distance calculation
+- Activity logging system
+- History tracking screen
+- AI fitness assistant chat
+- Clean and modern UI
 
-This project is a starting point for a Flutter application.
+## Tech Stack
+- Flutter
+- Dart
+- Pedometer package
 
-A few resources to get you started if this is your first Flutter project:
+## How to Run
+1. Clone this repo
+2. Run flutter pub get
+3. Run flutter run
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Project Demo
+LinkedIn video attached in submission
