@@ -1,4 +1,4 @@
-# Fitness Tracker App (CodeAlpha Internship)
+# Fitness Tracker App 
 
 A Flutter-based Fitness Tracker application built during my CodeAlpha internship.
 
